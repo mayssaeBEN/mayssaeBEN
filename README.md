@@ -24,6 +24,16 @@
 | **PiePHP** | Mini-framework PHP MVC : routeur, ORM, moteur de templates | [Code](https://github.com/mayssaeBEN/piephp) |
 | **Persona** | Agrégateur d'actualités piloté par IA, automatisé avec n8n | [Code](https://github.com/mayssaeBEN/persona) |
 
+### 📂 Autres projets
+
+| Projet | Ce que c'est | Liens |
+|---|---|---|
+| **Jeux VideOps** | Plateforme de jeux vidéo rétro avec pipelines CI/CD (GitHub Actions, tests, Lighthouse) | [Code](https://github.com/mayssaeBEN/jeux-video-devops-complet) · [Démo](https://mayssaeben.github.io/jeux-video-devops-complet/) |
+| **My Cinema** | Back-office de gestion d'un cinéma : films, salles et planning des séances (PHP, MySQL) | [Code](https://github.com/mayssaeBEN/my-cinema) |
+| **Générateur de CV** | Créer, prévisualiser et exporter un CV en PDF (PHP, Bootstrap, JavaScript) | [Code](https://github.com/mayssaeBEN/generateur-de-cv) |
+| **Klivio** | Intégration web responsive d'une maquette en HTML et Tailwind CSS | [Code](https://github.com/mayssaeBEN/HTMLandTAILWIND) · [Démo](https://mayssaeben.github.io/HTMLandTAILWIND/) |
+| **Portfolio** | Mon portfolio : Next.js, React, TypeScript, Tailwind CSS, Framer Motion | [Code](https://github.com/mayssaeBEN/portfolio-mayssae-BEN) · [Site](https://portfolio-mayssae-ben.vercel.app) |
+
 ### 🌍 Langues
 
 Français · Anglais · Arabe · Russe · Espagnol
